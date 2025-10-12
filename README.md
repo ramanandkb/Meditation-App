@@ -32,8 +32,8 @@ Platform Support	Android, iOS, Web
 
 Clone the Repository
 
-git clone https://github.com/yourusername/mindease.git
-cd mindease
+git clone 
+cd serenify
 
 
 Install Dependencies
@@ -63,3 +63,4 @@ Feel free to open an issue or submit a pull request.
 
 
 💡 Passionate about building meaningful and user-friendly applications that make daily life better.
+
